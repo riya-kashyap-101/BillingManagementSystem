@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+  <display-name>Billing Management System</display-name>
+  <!-- Hindi naam aur rupee symbol sahi save ho -->
+  <request-character-encoding>UTF-8</request-character-encoding>
+  <!-- Browser language na bheje tab bhi amount aur date sahi format ho -->
+  <context-param>
+    <param-name>jakarta.servlet.jsp.jstl.fmt.fallbackLocale</param-name>
+    <param-value>en_IN</param-value>
+  </context-param>
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+</web-app>
