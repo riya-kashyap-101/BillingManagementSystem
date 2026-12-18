@@ -14,7 +14,7 @@ public class DBUtil {
         try {
             Class.forName("org.postgresql.Driver");
         } catch (ClassNotFoundException e){
-            throw new RuntimeException("PostgreSQL Driver nahi mila", e);
+            throw new RuntimeException("PostgreSQL driver is not find", e);
         }
     }
 
